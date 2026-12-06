@@ -15,6 +15,7 @@ Status: **PASSED**
 - PASS — Valid JSON: data/current/grants.json
 - PASS — Valid JSON: data/history/2026-11-01T16-47-30.682591+00-00.json
 - PASS — Valid JSON: data/history/2026-08-02T14-48-07.567981+00-00.json
+- PASS — Valid JSON: data/history/2026-12-06T18-42-34.533367+00-00.json
 - PASS — Valid JSON: data/history/2026-10-09T16-58-32.227845+00-00.json
 - PASS — Valid JSON: data/history/2026-09-02T14-27-24.511779+00-00.json
 - PASS — Valid JSON: data/history/2026-12-04T19-01-07.983912+00-00.json
