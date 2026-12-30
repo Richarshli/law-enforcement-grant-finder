@@ -14,6 +14,7 @@ Status: **PASSED**
 - PASS — Valid JSON: config/grant-categories.json
 - PASS — Valid JSON: data/current/grants.json
 - PASS — Valid JSON: data/history/2026-08-01T14-47-32.890763+00-00.json
+- PASS — Valid JSON: data/history/2026-12-30T19-20-24.094482+00-00.json
 - PASS — Valid JSON: data/history/2026-09-14T16-21-14.008443+00-00.json
 - PASS — Valid JSON: data/history/2026-09-20T14-12-54.781452+00-00.json
 - PASS — Valid JSON: data/history/2026-12-07T23-48-05.383528+00-00.json
