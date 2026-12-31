@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:20:25.993276+00:00",
+  "generated_at": "2026-12-31T17:52:16.582994+00:00",
   "status": "PASSED",
   "checks": [
     {
@@ -304,6 +304,10 @@
     },
     {
       "name": "Valid JSON: data/history/2026-08-25T10-47-56.375503+00-00.json",
+      "passed": true
+    },
+    {
+      "name": "Valid JSON: data/history/2026-12-31T17-52-13.314167+00-00.json",
       "passed": true
     },
     {
